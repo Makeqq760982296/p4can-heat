@@ -17,5 +17,5 @@
 
 ## 当前版本
 v1.0.0
-👉 下载：https://github.com/Makeqq760982296/p4can-heat/releases/tag/v1.0.0
+👉 https://github.com/Makeqq760982296/p4can-heat/releases/tag/v1
 
