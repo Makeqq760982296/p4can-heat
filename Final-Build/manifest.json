@@ -1,0 +1,33 @@
+{
+  "product": "P4can-unlock-more",
+  "project": "p4can-heat",
+  "base_version": "v3.88.2",
+  "fw_version": "v3.88.3-c6-32v54",
+  "display_version": "v3.88.3",
+  "tag": "v3.88.3-c6-32v54",
+  "build_tag": "c6-32v54",
+  "hardware": {
+    "target": "Waveshare ESP32-P4 + ESP32-C6",
+    "flash_size_bytes": 33554432,
+    "flash_size_label": "32MB",
+    "hardware_revision": "REV3.X",
+    "warning": "仅适用于 32MB Flash；16MB 板子禁止刷写。"
+  },
+  "ota": {
+    "file": "P4can-unlock-more-v3.88.3-c6-32v54-ota.bin",
+    "size": 1801424,
+    "size_human": "1.72 MB",
+    "sha256": "e5041f67481217696597c283a49550c7e84d4683811fe5ae09ec8040c338f650",
+    "how": "手机连接模块热点后，在网页「设置 → 固件更新」选择此 OTA 包上传并刷写。"
+  },
+  "full": {
+    "file": "P4can-unlock-more-v3.88.3-c6-32v54-full.bin",
+    "size": 33554432,
+    "size_human": "32.00 MB",
+    "sha256": "48853d2093bfbafc8c8a95339e1daf7ec060fc073ce0d2ccc776daba0c27fd80",
+    "how": "32MB 整片镜像，仅用于 USB 线刷、首次烧录或救砖；不要通过网页 OTA 上传。"
+  },
+  "generated_at": "2026-12-22T09:29:11.204Z",
+  "generated_from": "用户提供的 v3.88.3-c6-32v54 预编译成品包；清单中的大小与 SHA-256 均直接对成品文件计算。",
+  "note": "OTA 只能写 app 分区；首次烧录、刷挂救砖或分区/引导变更时使用完整包线刷。"
+}
